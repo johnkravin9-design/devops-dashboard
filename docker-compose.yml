@@ -1,0 +1,21 @@
+version: '3.8'
+services:
+  python-api:
+    build: ./docker/python
+    ports:
+      - "8000:8000"
+    environment:
+      - GITHUB_TOKEN=ghp_your_token
+
+  java-analytics:
+    build: ./docker/java
+    ports:
+      - "8080:8080"
+
+  frontend:
+    build: ./docker/frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - python-api
+      - java-analytics

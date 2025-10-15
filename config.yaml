@@ -1,0 +1,3 @@
+github_token: ghp_your_token_here  # Get from GitHub Settings > Developer settings repos:
+johnkravin9-design/trend-idea-gen
+johnkravin9-design/multilang-boilerplate analytics_interval: 300  # seconds
